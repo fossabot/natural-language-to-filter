@@ -1,4 +1,6 @@
 # Natural Language to Filter
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FDomoApps%2Fnatural-language-to-filter.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2FDomoApps%2Fnatural-language-to-filter?ref=badge_shield)
+
 Sample code for a simple widget that converts natural language queries into Domo filter events using Domo's AI Service Layer.
 
 To configure this app, you just need to adjust the list of the columns to filter by in `app.js`. This app will use whichever LLM you have configured as the default for the text generation service in Domo's AI Service Layer. Typically, the default is set to DomoGPT, Domo's LLM hosted, to ensure that your data never leaves the Domo environment.
@@ -22,3 +24,7 @@ This is an experimental component. Feel free to open pull requests or log issues
 - This app won't be able to programatically adjust global date filters, but can filter on columns with date types.
 
 
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FDomoApps%2Fnatural-language-to-filter.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2FDomoApps%2Fnatural-language-to-filter?ref=badge_large)
